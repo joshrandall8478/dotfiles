@@ -1,6 +1,6 @@
 # joshrandall's dotfiles
 
-> [!INFO]
+> [!NOTE]
 > **AI Disclosure**
 > Just incase this bothres you, this project has *slight* AI assistance. Most notably, the `nvim` config out of experimentation.
 > Most/all other configs and all of the scripts were written by hand (or imported from other projects such as Papirus). To my knowledge, most/all wallpapers are not AI generated.
