@@ -2,7 +2,7 @@
 
 > [!NOTE]
 > ### AI Disclosure
-> Just incase this bothers you, this project has *slight* AI assistance. Most notably: the `nvim` config out of experimentation, `.chezmoiignore`, and some chezmoi templates for distinction between systems. These have **heavy** oversight by me, since they are used in my own system. <br>
+> Just incase this bothers you, this project has *slight* AI assistance. Most notably: the `nvim` config out of experimentation, `.chezmoiignore`, and some chezmoi templates for distinction between systems. These have **heavy** oversight by me, since they are used in my own system. <br><br>
 > Most/all other configs and all of the scripts were written by hand (or imported from other projects such as Papirus). All KDE configs, including my custom Plasma theme, was done by hand. To my knowledge, most/all wallpapers are not AI generated.
 
 > [!WARNING]
