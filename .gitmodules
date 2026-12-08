@@ -1,0 +1,3 @@
+[submodule "dot_local/share/wallpapers"]
+	path = dot_local/share/wallpapers
+	url = https://github.com/joshrandall8478/wallpapers.git
