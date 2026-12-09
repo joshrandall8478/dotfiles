@@ -118,8 +118,25 @@ The same repository can be applied on Windows; `.chezmoiignore` automatically sk
 chezmoi init --apply joshrandall8478
 ```
 
-## Visual Studio Code
-VS code comes with an extension list, and user settings to mimic close to what I use. To install the extensions, run the `install-vscode-extensions.sh` script:
+## Wallpapers Submodule
+This repo contains the [wallpapers](https://github.com/joshrandall8478/wallpapers) submodule, which can be pulled in the following ways:
+
+### First time setup
+If the repo is already cloned, use this to grab the wallpapers submodule:
 ```bash
-~/scripts/install-vscode-extensions.sh
+git submodule update --init --recursive
 ```
+### Regular updates
+To pull regular updates via `git pull`:
+```bash
+git pull --recurse-submodules
+```
+### Latest remote changes
+To pull the latest remote changes (ignoring the parent pointer):
+```bash
+git submodule update --remote --recursive
+```
+### Note to self
+If you're making updates to this submodule + pushing new commits, you must do `git add` to stage the changes to the submodule, to update the reference in this repository.
+
+
