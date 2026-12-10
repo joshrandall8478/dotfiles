@@ -1,3 +1,7 @@
+{{ if eq .chezmoi.os "darwin" -}}
+# macOS only
+export PATH="$PATH:/Applications/Visual Studio Code.app/Contents/Resources/app/bin"
+{{ end -}}
 {{- if eq .chezmoi.username "root" -}}
 # If you come from bash you might have to change your $PATH.
 # export PATH=$HOME/bin:$HOME/.local/bin:/usr/local/bin:$PATH
