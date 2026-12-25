@@ -3,6 +3,10 @@ assets
 .github
 .config.nu.swp
 
+{{ if or (ne .chezmoi.os "linux") (not (lookPath "pacman")) -}}
+.config/arch-update
+{{ end -}}
+
 {{ if ne .chezmoi.os "windows" -}}
 # Windows-only targets
 AppData
